@@ -1,5 +1,7 @@
 # QA Solidity Testing Portfolio
 
+[![Hardhat QA](https://github.com/adika3121/qa-solidity-hardhat-portfolio/actions/workflows/test.yml/badge.svg)](https://github.com/adika3121/qa-solidity-hardhat-portfolio/actions/workflows/test.yml)
+
 Hardhat project showcasing QA automation for a Solidity smart contract. The target is the public `SimpleAuction` practice contract from Solidity by Example, selected because it covers event-driven behavior, custom errors, ETH transfers, refund accounting, and time-based state transitions.
 
 Reference contract: https://docs.solidity.org/en/latest/solidity-by-example.html#simple-open-auction
